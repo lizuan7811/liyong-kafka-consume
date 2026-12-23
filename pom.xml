@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.liyong</groupId>
-    <artifactId>kafkaconsume</artifactId>
+    <artifactId>liyong-kafka-consume</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>kafkaconsume</name>
-    <description>kafkaconsume</description>
+    <name>liyong-kafka-consume</name>
+    <description>liyong-kafka-consume</description>
     <url/>
     <licenses>
         <license/>
